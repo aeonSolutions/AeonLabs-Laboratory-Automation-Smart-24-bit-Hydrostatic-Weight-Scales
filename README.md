@@ -16,9 +16,9 @@
 
 <br>
 
-# 24-bit Smart data Acquisiton SDAD for Weight Measurments
+# 24-bit Smart data Acquisition SDAD for Weight Measurements
 
-This is a 24-bit S.D.A.D. weight scale capable to do hydrostatic weight measurments up to 20Kg. 
+This is a 24-bit S.D.A.D. weight scale capable to do hydrostatic weight measurements up to 20 kg. 
 
 
 <p align="center">
